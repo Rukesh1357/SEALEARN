@@ -1,0 +1,25 @@
+{
+  "name": "server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "cross-env NODE_EXTRA_CA_CERTS=certs/tcs-corporate-ca-bundle.pem node src/index.js",
+    "seed": "cross-env NODE_EXTRA_CA_CERTS=certs/tcs-corporate-ca-bundle.pem node src/dataset/runSeed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "pdfkit": "^0.19.1",
+    "uuid": "^11.0.4",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}

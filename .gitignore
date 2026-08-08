@@ -1,0 +1,21 @@
+node_modules
+dist
+
+# SQLite database + WAL/SHM files (generated at seed/runtime, not source)
+**/data/*.db
+**/data/*.db-shm
+**/data/*.db-wal
+**/data/*.db-journal
+**/data/uploads/*
+!**/data/uploads/.gitkeep
+
+# Secrets / environment config
+.env
+.env.*
+!.env.example
+
+# Corporate TLS-interception CA bundle — internal infrastructure detail, not app source.
+# See server/certs/README.md for how to regenerate it locally.
+server/certs/*.pem
+
+*.log

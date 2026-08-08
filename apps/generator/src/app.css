@@ -1,0 +1,21 @@
+.chan-btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+.chan-btn {
+  padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2);
+  color: var(--text-secondary); font-size: 12.5px; font-weight: 700; cursor: pointer;
+}
+.chan-btn.active.cc { background: rgba(57,135,229,0.16); border-color: rgba(57,135,229,0.4); color: #cde2fb; }
+.chan-btn.active.if { background: rgba(144,133,233,0.18); border-color: rgba(144,133,233,0.45); color: #d8cffb; }
+
+.countdown-ring {
+  width: 46px; height: 46px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800;
+  background: conic-gradient(var(--accent-primary) calc(var(--pct) * 1%), var(--surface-3) 0);
+}
+.countdown-ring-inner {
+  width: 36px; height: 36px; border-radius: 50%; background: var(--surface-1);
+  display: flex; align-items: center; justify-content: center;
+}
+
+.feed-status-row { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 700px) { .two-col { grid-template-columns: 1fr; } }

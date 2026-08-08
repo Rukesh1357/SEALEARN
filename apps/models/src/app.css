@@ -1,0 +1,9 @@
+.model-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.model-card + .model-card { margin-top: 10px; }
+.model-card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+.model-name { font-size: 14px; font-weight: 800; }
+.model-role { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; margin-top: 2px; }
+.model-stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 12px; margin-top: 14px; }
+.model-stat { }
+.model-stat .v { font-size: 17px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.model-stat .l { font-size: 10.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; margin-top: 2px; }

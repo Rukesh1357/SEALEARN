@@ -1,0 +1,24 @@
+{
+  "name": "service-failure-learning-platform",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "server",
+    "apps/generator",
+    "apps/dashboard",
+    "apps/models"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "seed": "cross-env NODE_EXTRA_CA_CERTS=server/certs/tcs-corporate-ca-bundle.pem node server/src/dataset/runSeed.js",
+    "server": "cross-env NODE_EXTRA_CA_CERTS=server/certs/tcs-corporate-ca-bundle.pem node server/src/index.js",
+    "dev:generator": "npm run dev --workspace=apps/generator",
+    "dev:dashboard": "npm run dev --workspace=apps/dashboard",
+    "dev:models": "npm run dev --workspace=apps/models",
+    "dev": "concurrently -n SERVER,GEN,DASH,MODELS -c blue,green,magenta,yellow \"npm run server\" \"npm run dev:generator\" \"npm run dev:dashboard\" \"npm run dev:models\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "cross-env": "^10.1.0"
+  }
+}
